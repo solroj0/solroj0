@@ -10,43 +10,6 @@
 [Blog](https://github.com/solroj0/Blog/) - [Words](https://github.com/solroj0/Words/) - [Libraries](https://github.com/solroj0/Libraries) - [Figures](https://github.com/solroj0/Figures)
 
 -------------------------------------------------
-
-<b> 
-(:
-
-<b> Nov 18 </b>
-- sol playlist 
-
-<br> <b> Bathrooms. universal unitor, 2nd only to water. Replenishment and refuse. 
-<br> vocal excercises preparing index
-<br> -portable scanner (research)
-<br> goal various #/address to feed text to different sources (blog, words, birds)
-<br> https://m.youtube.com/watch?v=hXHq7AIYw1c
-
--------------------------------------------------
-
-<b> Nov 17 </b>
-<br> Expectation - satisfied 
-<br> Finally some decent sleep. Tomorrow hopefully some paper time finally. It just gets so dark so early.
-
--------------------------------------------------
-<b> Nov 16 (later) </b> 
-<br> Computers are so boring.
-
-<b> Nov 16 </b> 
-<br> ugh so flipping tired. mañana! 
-<br> I actually don't even like computers that much. I have a thinkpadz16, Steamdeck, and a number of android phones/devices mostly pixels (4a, 5, 6 (I think)) + 10 
-<br> I like privacy first graphene and all that. 
-
-I'm really doing all this for fun. I don't expect to use any of it for work (other than the map). I'd be happy just saying bananas and having it logged by time (location would be awesome). One of the best practices we have is speaking about them, their names, and their qualities. If you could see your spoken words as they leave your mind (maybe organized) - it would really enhance your output (maybe). Some regular consumer headphones' microphones capture voice very clearly even for the busiest streets of Manhattan.
-
-I want to study and make a difference and see what I come up with. I really dont want to be a programmer to be honest. I just like to learn. - I have extensive experience learning systems (beta testing, breaking games / exploit discovery, speedruns). 
-
-Im already kinda bored reading all this hahaha. Need paper. Goodnight.
-I like to organize and I think the best kind of organizing is to learn how to organize people. <i> Clearly </i> I need to polish my coarse edges still. Working on it.
-
-<br>
-
 ---
 
 <br> Possible Goals / Ideas
