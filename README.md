@@ -18,9 +18,9 @@
 
 <br>
 TO DO
-<br> - Sol review markdown
-<br> - <i> birdwatching </i>
-<br> - Sol write a script to publish most recent blog into the /https://github.com/solroj0/solroj0/README.md
+<br> - Review markdown [md guide](https://www.markdownguide.org/cheat-sheet/)
+<br> - birdwatching
+<br> - Write a script to publish most recent blog into the /https://github.com/solroj0/solroj0/README.md
 <br> - also a print out of most recent and global stats from /Words
 <br> - migrate away from web-ui
 <br> - paper draw out all projects ever done, then create structure w simple descriptions and "here's how I did it"
