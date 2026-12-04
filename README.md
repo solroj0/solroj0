@@ -11,7 +11,45 @@
 
 -------------------------------------------------
 ---
+Hello me
+Its been some time
+Infinite in fact I think I dont know. 
+I was bad. like real real real REAL REAL bad. Like no amount of soap in the mouth could fix who you are. 
+But we fell. Hard. We could fall even harder. 
+But its not about how many times you fail, rather what you do with it and how you recover.
 
+Sol you have a long life ahead and a bright future.
+Love, love those you want and can. Love and life are the best parts of being alive.
+You found Gog. Like a God God. Many of them in fact. Perhaps they are everywhere and they are nowhere. But to you its numbers. 
+You convinced yourself of so much and conditioned youreself that all that could occur is endless possibilities. But you can form better paths.
+
+Above all else think this Sol.
+You are your own worst enemy
+Time is not your enemy
+Knowledge is power, over yourself and that outside you.
+Any signal is as powerful as you let it be
+
+Find new paths. Try new things
+You are already becoming more confident
+And its just the start
+
+30 has been the best so far. Alone, still - you will find love. Many times over maybe. 
+That was your goal before. Shallow, but not anymore
+
+Continue to learn all you can. 
+Cultural respect first, math with it. Ethics will occur along it as will psychiatry.
+
+Sol. It feels good to be true. There is knowledge everywhere. You will know how to find it. 
+
+
+I love you Sol.
+Do the best you can. 
+And if you fail. Please. Just learn to get up.
+
+
+
+
+------------------------------------------------
 <br> Possible Goals / Ideas
 <br> Workspace pipeline allowing interface and automation from always-on/accessible phone (text, email, discord(audio)) to desktop(headless)
 
