@@ -11,6 +11,27 @@
 
 -------------------------------------------------
 ---
+why did you start running away from everything
+why do you think extremes are the way to go? 
+games, when did you start playing them
+
+this will take forever if you think it will
+make a written history or timeline and fill in all the gaps
+
+where did you learn to set your motivations
+why did you leave religion? 
+why did you find it again
+
+what are you really afraid of? 
+why do you think its ok to hurt others in order to experience and make yourself stronger
+
+its 2026 and you are better in a direction but eaually worse in many others.
+
+
+youll get it. and it will suck. so fucking bad. but thats how you remove all this negative loop from your hanits and mind. 
+
+
+---------
 Hello me
 Its been some time
 Infinite in fact I think I dont know. 
