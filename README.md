@@ -9,6 +9,15 @@
 
 [Blog](https://github.com/solroj0/Blog/) - [Words](https://github.com/solroj0/Words/) - [Libraries](https://github.com/solroj0/Libraries) - [Figures](https://github.com/solroj0/Figures)
 
+
+-------------------------------------------------
+---
+
+
+It's difficult and you don't know where to start, but just keep asking for help. Sol you didn't have a support group and whoever cared for you, you pushed away. You don't want to be like this ever again. And your family has been the first and most important, but you have to be able to make friends and ask for help in other places. You don't have to be alone to get through this or anything anymore. Please just keep trying and helping and making sure what you do is the right thing.
+
+
+
 -------------------------------------------------
 ---
 why did you start running away from everything
