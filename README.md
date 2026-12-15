@@ -9,6 +9,19 @@
 
 [Blog](https://github.com/solroj0/Blog/) - [Words](https://github.com/solroj0/Words/) - [Libraries](https://github.com/solroj0/Libraries) - [Figures](https://github.com/solroj0/Figures)
 
+------------------------------------------------
+
+Almost 2027. So excited! 
+2030 soon. 2040. 2045. 2050, scary.
+
+
+
+
+
+
+
+
+
 
 -------------------------------------------------
 ---
