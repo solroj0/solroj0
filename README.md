@@ -10,6 +10,13 @@
 [Blog](https://github.com/solroj0/Blog/) - [Words](https://github.com/solroj0/Words/) - [Libraries](https://github.com/solroj0/Libraries) - [Figures](https://github.com/solroj0/Figures)
 
 ------------------------------------------------
+I read through some of my writing from a month ago and really put into perspective how quickly things can change. 
+
+I have a new set of goals to accomplish and they seem daunting, as they usually do. Trust the process and yourself. You're bound to reach them.
+
+
+
+------------------------------------------------
 
 Almost 2027. So excited! 
 2030 soon. 2040. 2045. 2050, scary.
